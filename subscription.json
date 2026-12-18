@@ -1,0 +1,32 @@
+{
+  "name": "靓女的源",
+  "plugins": [
+    {
+      "id": "com.av01.media",
+      "name": "AV01",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "AV01(www.av01.media)成人视频源：最新/最热/中文字幕/女优/片商/标签分组，中文标题，搜索，HLS播放",
+      "manifest": "av01.idjplugin"
+    },
+    {
+      "id": "com.xnxx.innet",
+      "name": "XNXX",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": true,
+      "description": "XNXX(xnxx.in.net)视频源：首页/最佳/热门/搜索，含赛伦、意大利复古与女S折磨男专区",
+      "manifest": "xnxx.idjplugin"
+    },
+    {
+      "id": "com.32y9de.sihu",
+      "name": "四虎",
+      "version": "1.0.7",
+      "type": "video",
+      "adult": true,
+      "description": "四虎(32y9de.com)成人源：国产/视频/女优/女性向纯爱/欧美系列/电影/图文/排行榜大标题分组，女优50人全收（更多女优二级列表），搜索，HLS+MP4播放，图文详情",
+      "manifest": "sihu.idjplugin"
+    }
+  ]
+}
