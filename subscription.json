@@ -45,6 +45,15 @@
       "adult": true,
       "description": "四虎(32y9de.com)成人源：国产/视频/女优/女性向纯爱/欧美系列/电影/图文/排行榜大标题分组，女优50人全收（更多女优二级列表），搜索，HLS+MP4播放，图文详情",
       "manifest": "sihu.idjplugin"
+    },
+    {
+      "id": "com.mrds66.main",
+      "name": "每日大赛",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": true,
+      "description": "每日大赛(mrds66.com)：按网站分类浏览，视频帖在线播放（多视频全列），图文帖详情看图，合集帖可跳转子帖",
+      "manifest": "mrds.idjplugin"
     }
   ]
 }
