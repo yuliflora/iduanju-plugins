@@ -49,7 +49,7 @@
     {
       "id": "com.mrds66.main",
       "name": "每日大赛",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "type": "video",
       "adult": true,
       "description": "每日大赛(mrds66.com)：按网站分类浏览，单视频帖视频在最前，多视频帖视频与图片分开排（视频一、视频二……），正文文字按网站原文对应，合集帖可跳转子帖",
