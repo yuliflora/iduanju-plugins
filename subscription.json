@@ -11,6 +11,15 @@
       "manifest": "asmr.idjplugin"
     },
     {
+      "id": "com.4kvm.muse",
+      "name": "4KVM",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "4KVM（4kvm.org）：4K/1080P 影视站，首页/电影/电视剧/动漫/综艺/片单照网站导航，地区/类型/年份/标签/排序筛选做进分类，多集选集，m3u8 直链播放",
+      "manifest": "4kvm.idjplugin"
+    },
+    {
       "id": "com.av01.media",
       "name": "AV01",
       "version": "1.0.1",
@@ -18,6 +27,15 @@
       "adult": true,
       "description": "AV01(www.av01.media)成人视频源：最新/最热/中文字幕/女优/片商/标签分组，中文标题，搜索，HLS播放",
       "manifest": "av01.idjplugin"
+    },
+    {
+      "id": "com.aeete.auete",
+      "name": "Auete影视",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "Auete影视：高清精品影视，电影/电视剧/综艺/动漫/其他/AI影视照网站原始分类，多线路 m3u8 直链播放，多域名自动切换（站内搜索需验证码，插件内不可用）",
+      "manifest": "auete.idjplugin"
     },
     {
       "id": "com.lusthub.webid",
@@ -38,6 +56,15 @@
       "manifest": "xnxx.idjplugin"
     },
     {
+      "id": "com.ddys.muse",
+      "name": "低端影视",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "低端影视（dduanys.lol/.homes/.beauty 多域名自动切换）：首页/电影/剧集/综艺/动漫/片单照网站排，含豆瓣评分/近期热门与分类筛选，多播放源可选，m3u8 直链播放",
+      "manifest": "ddys.idjplugin"
+    },
+    {
       "id": "com.32y9de.sihu",
       "name": "四虎",
       "version": "1.0.9",
@@ -54,6 +81,33 @@
       "adult": true,
       "description": "每日大赛(mrds66.com)：主站打不开自动切子站 mrds.com，按网站分类浏览，单视频帖视频在最前，多视频帖视频与图片分开排，正文文字按网站原文对应，合集帖可跳转子帖",
       "manifest": "mrds.idjplugin"
+    },
+    {
+      "id": "com.aipan.muse",
+      "name": "爱盼",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "爱盼（aipan.me，镜像 aipan.win）：4K影视网盘/磁力资源索引，分类照网站原始排，详情页显示夸克/光鸭/迅雷网盘与磁力链接；源站不播放，App 内无法直接播放，需转存/下载",
+      "manifest": "aipan.idjplugin"
+    },
+    {
+      "id": "com.pianku.muse",
+      "name": "片库",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "片库（pianku.online）：电影/剧集/动漫/综艺/B站照网站原始分类，多线路（备用直链+腾讯/奇异/优酷/芒果/B站解析），镜像自动切换",
+      "manifest": "pianku.idjplugin"
+    },
+    {
+      "id": "com.jianyunys.muse",
+      "name": "简云影视",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "简云影视（jianyunys.com，现名极速追剧 jisuzhuiju.com）：纯净无广告/1080P，电视剧/电影/动漫/综艺/短剧照网站分类排，多线路可切换，m3u8 直链播放",
+      "manifest": "jianyun.idjplugin"
     }
   ]
 }
