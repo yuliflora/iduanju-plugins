@@ -83,15 +83,6 @@
       "manifest": "mrds.idjplugin"
     },
     {
-      "id": "com.aipan.muse",
-      "name": "爱盼",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": false,
-      "description": "爱盼（aipan.me，镜像 aipan.win）：4K影视网盘/磁力资源索引，分类照网站原始排，详情页显示夸克/光鸭/迅雷网盘与磁力链接；源站不播放，App 内无法直接播放，需转存/下载",
-      "manifest": "aipan.idjplugin"
-    },
-    {
       "id": "com.pianku.muse",
       "name": "片库",
       "version": "1.0.0",
