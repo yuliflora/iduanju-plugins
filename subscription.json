@@ -76,7 +76,7 @@
     {
       "id": "com.mrds66.main",
       "name": "每日大赛",
-      "version": "1.3.8",
+      "version": "1.3.9",
       "type": "video",
       "adult": true,
       "description": "每日大赛(mrds66.com)：主站打不开自动切子站 mrds.com，按网站分类浏览，单视频帖视频在最前，多视频帖视频与图片分开排，正文文字按网站原文对应，合集帖可跳转子帖",
