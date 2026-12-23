@@ -83,6 +83,15 @@
       "manifest": "mrds.idjplugin"
     },
     {
+      "id": "com.ikanbot.muse",
+      "name": "爱看机器人",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "爱看机器人（ikanbot.com）：全网聚合影视搜索源，电影/剧集/榜单/片单/分类照网站排，多线路可切换，m3u8 直链播放",
+      "manifest": "ikanbot.idjplugin"
+    },
+    {
       "id": "com.pianku.muse",
       "name": "片库",
       "version": "1.0.0",
