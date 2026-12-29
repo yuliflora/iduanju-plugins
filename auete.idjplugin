@@ -60,12 +60,15 @@
         "*.imgzy360.com",
         "*.maoyanimg.top",
         "*.mdzypic.com",
-        "*.doubanio.com"
+        "*.doubanio.com",
+        "ynztctv.com",
+        "*.meituan.net",
+        "*.yuntuoguan.top"
       ]
     },
     "schema": 1,
     "type": "video",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "integrity": {
       "files": {
         "main.js": "sha256-/trtY26vAldo+Ev+LW+Bm+WcVuOefauIth0Ac1Ajxas="
