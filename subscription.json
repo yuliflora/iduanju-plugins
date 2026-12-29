@@ -94,10 +94,10 @@
     {
       "id": "com.pianku.muse",
       "name": "片库",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "video",
       "adult": false,
-      "description": "片库（pianku.online）：电影/剧集/动漫/综艺/B站照网站原始分类，多线路（备用直链+腾讯/奇异/优酷/芒果/B站解析），镜像自动切换",
+      "description": "片库（pianku.online）：电影/电视剧/动漫/综艺/短剧/漫剧等照网站原始分类，多线路（自营直链+腾讯/奇异/优酷/芒果/B站解析），镜像自动切换",
       "manifest": "pianku.idjplugin"
     },
     {
