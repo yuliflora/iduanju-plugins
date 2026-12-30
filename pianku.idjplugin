@@ -52,12 +52,13 @@
         "jimaoys82.com",
         "jimaoys83.com",
         "*.jimaoys94.com",
-        "jimaoys94.com"
+        "jimaoys94.com",
+        "hongniuzyimage.com"
       ]
     },
     "schema": 1,
     "type": "video",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "integrity": {
       "files": {
         "main.js": "sha256-fOYwFODJ64GJU1Jm+KNOAyg308kb/1h+QTzi7xzexMw="
