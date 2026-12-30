@@ -63,12 +63,13 @@
         "*.doubanio.com",
         "ynztctv.com",
         "*.meituan.net",
-        "*.yuntuoguan.top"
+        "*.yuntuoguan.top",
+        "hongniuzyimage.com"
       ]
     },
     "schema": 1,
     "type": "video",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "integrity": {
       "files": {
         "main.js": "sha256-/trtY26vAldo+Ev+LW+Bm+WcVuOefauIth0Ac1Ajxas="
