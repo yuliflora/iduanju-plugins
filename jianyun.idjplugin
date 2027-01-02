@@ -36,12 +36,13 @@
         "*.tyghyj.com",
         "*.jisuzyv.com",
         "*.doubanio.com",
-        "*.alicdn.com"
+        "*.alicdn.com",
+        "*.jisuiiipop.com"
       ]
     },
     "schema": 1,
     "type": "video",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "integrity": {
       "files": {
         "main.js": "sha256-CS/UxS7aBifkEQ4MNlZfFIXz6icTgkXHaq3L40OnOsI="
